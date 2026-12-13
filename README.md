@@ -53,7 +53,8 @@ Power BI Desktop (free)
 - Clear titles, KPI cards on top and a summary page for storytelling
 
 ## Screenshots
-![Dashboard page 1](<img width="1321" height="734" alt="dashboard_page1" src="https://github.com/user-attachments/assets/ab421d69-6227-45a5-890c-74d76ee30a29" />
+![Dashboard page 1](<img width="1321" height="734" alt="dashboard_page1" src="https://github.com/user-attachments/assets/e1171fc2-6dd0-4a65-9c0e-4a5f8050f9f7" />
 )
-![Summary page 2](<img width="1327" height="732" alt="Dashboard_summary_page2" src="https://github.com/user-attachments/assets/4910b36a-294f-4ecd-a3f9-5f905682677d" />
+![Summary page 2](<img width="1327" height="732" alt="Dashboard_summary_page2" src="https://github.com/user-attachments/assets/eaf0965b-6125-4d9c-b261-a7b6f1892479" />
+
 )
